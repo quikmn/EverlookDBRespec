@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: EverlookDB Respec
+## Notes: Shows in the talent window what a respec costs you now and when it gets cheaper. /respec
+## Author: quikmn
+## Version: 0.1.0
+## SavedVariablesPerCharacter: EverlookDBRespecChar
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## X-License: GPL-3.0
+
+Price.lua
+Core.lua

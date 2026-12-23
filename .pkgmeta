@@ -1,0 +1,5 @@
+package-as: EverlookDBRespec
+
+ignore:
+  - README.md
+  - tests
